@@ -10,7 +10,7 @@ local USB_SWITCH_PRODUCT = 0x0101
 
 local M1DDC_PATH = "/opt/homebrew/bin/m1ddc"
 local MAC_INPUT_ID = "15"
-local WIN_INPUT_ID = "17"
+local WIN_INPUT_ID = "18" -- 17 is the other HDMI port, just in case
 
 
 
