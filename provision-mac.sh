@@ -68,6 +68,11 @@ sudo ln -sfn $HBBASE/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMa
 sudo cp /etc/pam.d/sudo_local.template /etc/pam.d/sudo_local
 sudo sed -i "" "s/#auth/auth/" /etc/pam.d/sudo_local
 
+# disable the "smart" emoji picker that doesn't understand how humans use emoji
+## (should be down with the other defaults settings but I didn't feel like re-organizing
+##  the sudo elements... for now)
+sudo defaults write /Library/Preferences/FeatureFlags/Domain/UIKit.plist emoji_enhancements -dict-add Enabled -bool NO
+
 # no more sudo needed!
 still_need_sudo=0
 sudo -k
