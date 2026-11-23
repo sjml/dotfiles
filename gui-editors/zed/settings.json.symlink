@@ -68,6 +68,7 @@
     "dock": "left",
   },
   "collaboration_panel": {
+    "button": false,
     "dock": "left",
   },
   "agent": {
@@ -76,6 +77,7 @@
     "model_parameters": [],
   },
   "git_panel": {
+    "tree_view": true,
     "dock": "left",
   },
   "disable_ai": true,
@@ -115,6 +117,12 @@
     "Python": ["SCsub"],
   },
   "languages": {
+    "Svelte": {
+      "hard_tabs": true
+    },
+    "TypeScript": {
+      "hard_tabs": true
+    },
     "Go": {
       "format_on_save": "on"
     }

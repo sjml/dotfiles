@@ -32,7 +32,7 @@
 	"workbench.iconTheme": "simple-icons",
 
 	//// in general, keep things a little bigger than default for my poor eyes
-	"editor.fontSize": 13,
+	"editor.fontSize": 16,
 	"debug.console.fontSize": 14,
 	"terminal.integrated.fontSize": 14,
 	"terminal.integrated.lineHeight": 1.05,
@@ -241,5 +241,35 @@
 	"terminal.integrated.enableKittyKeyboardProtocol": false,
 	"[json]": {
 		"editor.defaultFormatter": "vscode.json-language-features"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "vscode.json-language-features"
+	},
+	"gitlens.hovers.enabled": false,
+	"[html]": {
+		"editor.defaultFormatter": "vscode.html-language-features"
+	},
+	"editor.pasteAs.preferences": [],
+	"workbench.browser.openLocalhostLinks": false,
+	"[typescript]": {
+		"editor.defaultFormatter": "denoland.vscode-deno"
+	},
+	"yaml.disableSchemaDetection": [
+		"**/.github/workflows/*.yml",
+		"**/.github/workflows/*.yaml",
+		"**/.gitea/workflows/*.yml",
+		"**/.gitea/workflows/*.yaml",
+		"**/.forgejo/workflows/*.yml",
+		"**/.forgejo/workflows/*.yaml"
+	],
+	"json.schemaDownload.trustedDomains": {
+		"https://deno.land": true,
+		"https://developer.microsoft.com/json-schemas/": true,
+		"https://json-schema.org/": true,
+		"https://json.schemastore.org/": true,
+		"https://raw.githubusercontent.com/devcontainers/spec/": true,
+		"https://raw.githubusercontent.com/microsoft/vscode/": true,
+		"https://schemastore.azurewebsites.net/": true,
+		"https://www.schemastore.org/": true
 	},
 }
