@@ -1,4 +1,7 @@
 # keep filenames from getting too long
 --output "%(title).150B.%(ext)s"
 
+# some sites pipe you through a PHP file or something, and it needs
+## to be renamed for the file to be useful, but yt-dlp is a little
+## overprotective and won't let you download a "non-media" file by default
 --compat-options allow-unsafe-ext
