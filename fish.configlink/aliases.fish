@@ -10,6 +10,7 @@ alias mkdir="mkdir -p"
 
 alias ghwatch='gh run watch --exit-status $(gh run list -L 1 --json databaseId | jq ".[].databaseId")'
 
+alias ytmp4='yt-dlp --format "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best"'
 
 # platform-specific aliases
 switch (uname)
