@@ -32,6 +32,7 @@ end
 ## Installed stuff (mostly from Homebrew)
 set -a myPath /opt/homebrew/opt/imagemagick-full/bin
 set -a myPath /opt/homebrew/opt/ffmpeg-full/bin
+set -a myPath /opt/homebrew/opt/curl/bin
 set -a myPath /opt/homebrew/bin
 set -a myPath /opt/homebrew/sbin
 set -a myPath /usr/local/bin
