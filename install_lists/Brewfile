@@ -240,7 +240,6 @@ cask 'zerobranestudio'
 cask 'github'
 
 cask 'kaleidoscope@2'
-cask 'riffle'
 cask 'hex-fiend'
 cask 'httpie-desktop'
 
