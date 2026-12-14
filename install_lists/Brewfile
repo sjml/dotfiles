@@ -2,7 +2,6 @@
 brew 'fish'
 brew 'zsh'
 brew 'bash'
-brew 'powershell'
 brew 'coreutils'
 brew 'parallel'
 brew 'pv'
@@ -31,6 +30,7 @@ brew 'sevenzip'
 ## ones I actually use
 brew 'python'
 brew 'python-setuptools'
+brew 'python-packaging'
 brew 'python-tk'
 brew 'virtualenv'
 # brew 'uv' # for Python, someday
@@ -41,23 +41,14 @@ brew 'go'
 brew 'zig'
 brew 'r'
 brew 'ruby'
-brew 'php' # look, i'm not proud of it, but
-brew 'composer'
 brew 'nasm'
 brew 'wabt'
 brew 'wasmtime'
+brew 'wasm-tools'
+brew 'binaryen'
 
 ## don't really use, but needed for other things
 brew 'openjdk'
-
-## ones I keep meaning to learn
-brew 'erlang'
-brew 'elixir'
-brew 'elm'
-brew 'ghc'
-brew 'cabal-install'
-brew 'haskell-stack'
-brew 'haxe'
 
 # network stuff
 brew 'wget'
@@ -66,7 +57,6 @@ brew 'nmap'
 brew 'tcptraceroute'
 brew 'tor'
 brew 'felinks'
-brew 'openconnect'
 brew 'xxhash'
 brew 'telnet'
 brew 'netcat'
@@ -117,6 +107,8 @@ brew 'flatbuffers'
 brew 'cloc'
 brew 'scc'
 brew 'dprint'
+brew 'goreleaser'
+brew 'golangci-lint'
 
 ## gcc versions so I can test stuff out
 brew 'gcc'
@@ -124,12 +116,11 @@ brew 'gcc@11'
 brew 'gcc@12'
 brew 'gcc@13'
 brew 'gcc@14'
+brew 'gcc@15'
 
 ## virtualization
 brew 'qemu'
 brew 'podman'
-brew 'docker'
-brew 'colima'
 
 ## search and store
 brew 'ripgrep'
@@ -138,10 +129,11 @@ brew 'yq'
 brew 'htmlq'
 brew 'sqlite'
 brew 'sqlite-utils'
-brew 'testdisk'
 
 # graphics tools
-brew 'imagemagick-full'
+brew 'imagemagick-full' # path will be set to point here instead of base
+brew 'ffmpeg-full' # path will be set to point here instead of base
+brew 'vips'
 brew 'exiftool'
 brew 'ghostscript'
 brew 'jpeg'
@@ -151,6 +143,7 @@ brew 'librsvg'
 brew 'cpdf'
 brew 'mupdf-tools'
 brew 'diff-pdf'
+brew 'pdftk-java'
 brew 'woff2'
 brew 'pngcrush'
 brew 'pngquant'
@@ -159,6 +152,7 @@ brew 'mozjpeg'
 brew 'gifski'
 brew 'gifsicle'
 brew 'svgo'
+brew 'fontforge'
 
 # various and sundry
 brew 'pandoc'
@@ -171,7 +165,6 @@ brew 'lame'
 brew 'libdvdcss'
 brew 'yt-dlp'
 brew 'gallery-dl'
-brew 'ffmpeg-full'
 brew 'yap'
 # brew 'speedtest-cli' # deprecated, would be nice to have a replacement
 # brew 'dieharder'  # removed from homebrew? :(
@@ -184,6 +177,7 @@ brew 'm1ddc'
 brew 'hyperfine'
 brew 'gnu-units'
 brew 'imessage-exporter'
+brew 'testdisk'
 
 # amusements!
 brew 'nethack'
@@ -204,37 +198,35 @@ brew 'sjml/sjml/hdr-resize'
 tap 'homebrew/cask'
 
 # infrastructure
-cask '1password'
-cask '1password-cli'
+## 1Password is in time-out for now while I experiment w/Bitwarden
+# cask '1password'
+# cask '1password-cli'
+cask 'bitwarden'
 # cask 'backblaze' # don't use homebrew for this; upgrade will bork things
-cask 'backblaze-downloader'
+cask 'backblaze-restore'
 cask 'mullvad-vpn'
 
 # internet
 cask 'firefox'
-cask 'chromium'
+cask 'ungoogled-chromium'
 cask 'google-chrome'
-cask 'orion'
 cask 'tor-browser'
-cask 'zen'
 
 cask 'transmit'
-cask 'cyberduck'
 cask 'transmission'
 cask 'jdownloader'
 
 cask 'whatsapp'
-cask 'telegram'
 cask 'signal'
 cask 'zoom'
-cask 'webex'
 cask 'discord'
-cask 'slack'
 cask 'microsoft-teams'
 
-# writing and office
+# writing and office and study
 cask 'scrivener'
 cask 'microsoft-office'
+cask 'microsoft-auto-update'
+# cask 'libreoffice'
 cask 'zotero'
 cask 'anki'
 cask 'skim'
@@ -244,52 +236,44 @@ cask 'visual-studio-code'
 cask 'zed'
 cask 'sublime-text'
 cask 'zerobranestudio'
-cask 'processing'
 
 cask 'github'
-cask 'sourcetree'
 
-cask 'dash'
 cask 'kaleidoscope@2'
+cask 'riffle'
 cask 'hex-fiend'
 cask 'httpie-desktop'
 
-cask 'postgres-app'
 cask 'base'
 
 cask 'sf-symbols'
 
 # programming languages
 cask 'dotnet-sdk'
-cask 'rstudio'
-cask 'julia-app'
+# cask 'rstudio'
+# cask 'julia-app'
 
 # artsy/media
 # cask 'godot' # manually install godot to control versioning
 # cask 'godot-mono'
 cask 'blender'
 cask 'blockbench'
-cask 'dust3d'
-cask 'freecad'
-cask 'affinity-designer'
+# cask 'dust3d' # disabled because no gatekeeper
+cask 'affinity'
 cask 'inkscape'
-cask 'fontforge'
-cask 'krita'
 cask 'texturepacker'
 cask 'tiled'
-cask 'pixelorama'
+# cask 'pixelorama' # disabled because no gatekeeper
 cask 'audacity'
 cask 'losslesscut'
 cask 'twine-app'
 cask 'inky'
-cask 'nodebox'
 cask 'obs'
-cask 'shotcut'
 
 
 # various virtualization thingies
-cask 'multipass'
 cask 'utm'
+# cask 'multipass' # not using for now
 # cask 'vmware-fusion' # probably dead?
 # cask 'virtualbox' # no arm support
 # cask 'crossover' # mostly have windows machines to do windows things
@@ -298,20 +282,18 @@ cask 'utm'
 # entertainment
 cask 'itch'
 cask 'gog-galaxy'
-cask 'epic-games'
 cask 'steam'
-cask 'nvidia-geforce-now'
-cask 'whisky'
+cask 'epic-games'
 
 cask 'minecraft'
 cask 'marathon'
 cask 'marathon-2'
 cask 'marathon-infinity'
+cask 'scummvm-app'
 
 cask 'handbrake-app'
 cask 'iina'
 cask 'vlc'
-# cask 'mpv' # renamed to something scary, but not really using anyway
 cask 'calibre'
 cask 'thorium'
 cask 'yacreader'
@@ -321,26 +303,18 @@ cask 'adobe-digital-editions'
 cask 'hammerspoon'
 # cask 'arq' # kinda aggro; look again later
 cask 'the-unarchiver'
-cask 'selfcontrol'
+cask 'betterzip'
 cask 'time-out'
-cask 'balenaetcher'
-cask 'unetbootin'
+cask 'etcher'
 cask 'mkvtoolnix-app'
 cask 'keepingyouawake'
 cask 'a-better-finder-rename'
 cask 'pastebot'
-cask 'crunch-app'
 cask 'sloth'
-cask 'betterzip'
 
-# quicklook stuff
-cask 'qlstephen'
+# quicklook stuff (wish there was more of it...)
 cask 'qlmarkdown'
-cask 'quicklook-json'
-cask 'qlprettypatch'
-cask 'quicklook-csv'
 cask 'suspicious-package'
-cask 'qlcolorcode'
 cask 'quicklook-video'
 cask 'apparency'
 
@@ -363,7 +337,6 @@ brew 'mas'
 mas 'Xcode',               id: 497799835
 mas 'Calca',               id: 635758264
 mas 'Ultra Character Map', id: 520265986
-mas 'WorldWideWeb',        id: 1621370168
 
 # internet
 # mas 'Messenger',           id: 1480068668 # (discontinued)
@@ -379,11 +352,10 @@ mas 'Kindle',              id: 302584613
 # utility
 mas 'GrandPerspective',    id: 1111570163
 mas 'Menu World Time',     id: 1446377255
-# mas 'EasyRes',             id: 688211836 # discontinued? :(
 mas 'Shareful',            id: 1522267256
 mas 'Discovery',           id: 1381004916
 mas 'Notchmeister',        id: 1599169747
-mas 'HazeOver'             id: 430798174
+mas 'HazeOver',             id: 430798174
 
 # graphics and office
 mas 'Pixelmator Pro',      id: 1289583905
@@ -394,4 +366,3 @@ mas 'GIPHY Capture',       id: 668208984
 mas 'Pages',               id: 361309726
 mas 'Numbers',             id: 361304891
 mas 'Keynote',             id: 361285480
-# mas 'Highland 2',          id: 1171820258 # discontinued? :(
