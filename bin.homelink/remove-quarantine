@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+
+# helpful to be able to "bless" things I know are safe even if Apple does not
+
+# use with caution, etc.
+
+set -e
+
+if [ "$#" -eq 0 ]; then
+  echo "Gotta give something to dequarantine!"
+  exit 1
+fi
+
+for target in "$@"; do
+  if [ -e "$target" ]; then
+    /usr/bin/xattr -r -d com.apple.quarantine "$target" 2>/dev/null || true
+  else
+    echo "$target doesn't seem to exist?" >&2
+  fi
+done
